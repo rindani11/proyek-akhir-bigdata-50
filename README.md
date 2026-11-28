@@ -1,0 +1,3 @@
+- **Nama:** Rindani Ayu Larasati
+- **NPM:** 2505060050
+- **Varian Pertanyaan Bisnis:** Varian 0 (Fokus Pembatalan dan Logistik)

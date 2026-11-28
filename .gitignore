@@ -1,0 +1,6 @@
+data_proyek/
+*.csv
+*.json
+*.parquet
+.ipynb_chekpoints/
+__pycache__/
